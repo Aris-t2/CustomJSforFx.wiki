@@ -81,7 +81,7 @@ Place these old items on any toolbar in customizing mode.
 **'Undo Close Tab' Button**  
 Restore old tabs using a toolbar button. 
 
-**Tabs Toolbar Click Scripts ** 
+**Tabs Toolbar Click Scripts**  
 - double-click anywhere (incl. tabs and buttons) on tabs toolbar to open a new tab
 - double-click on tabs toolbar to open a new tab [Firefox titlebar only]
 - double-click on tabs toolbar does nothing [Firefox titlebar only]

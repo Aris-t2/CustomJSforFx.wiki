@@ -59,9 +59,11 @@ Open bookmarks backup and restore features using toolbar buttons.
 - click opens downloads library
 - middle-click opens downloads area in a new tab  
 
-**Expand Edit Bookmarks Popup**  
+**Expand 'Edit Bookmarks' Popup**  
 - increase folder tree box 
 - hide bookmarks image preview 
+
+![](https://raw.githubusercontent.com/Aris-t2/CustomJSforFx/master/scripts_preview_images/editbookmarkspopup_expanded.png)
 
 **Favicon In Urlbar / Location Bar / Awesomebar** ![](https://raw.githubusercontent.com/Aris-t2/CustomJSforFx/master/scripts_preview_images/favicon_in_urlbar.png)  
 Restores websites favicon inside location bars identity box.

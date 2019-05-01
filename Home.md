@@ -67,6 +67,8 @@ Open bookmarks backup and restore features using toolbar buttons.
 
 **Favicon In Urlbar / Location Bar / Awesomebar** ![](https://raw.githubusercontent.com/Aris-t2/CustomJSforFx/master/scripts_preview_images/favicon_in_urlbar.png)  
 Restores websites favicon inside location bars identity box.
+- badge for sites with granted permissions
+- chose icon for sites without favicons: sheet, globe, brand or browsers i-icon 
 
 **Urlbars / Location Bars / Awesomebars Autocomplete Popup With Two-lined Results**  
 ![](https://raw.githubusercontent.com/Aris-t2/CustomJSforFx/master/scripts_preview_images/locationbar_popup_classic_with_two_lined_results.png)  
